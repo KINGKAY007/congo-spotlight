@@ -316,7 +316,7 @@ section{ position: relative; }
 .footer-grid{ display: grid; grid-template-columns: 1.3fr .8fr .8fr 1.1fr; gap: 40px; margin-bottom: 56px; }
 .footer-brand .brand-word{ color: var(--white); }
 .footer-brand p{ margin-top: 16px; font-size: 14.5px; max-width: 280px; }
-.footer-social{ display: flex; gap: 10px; margin-top: 22px; }
+.footer-social{ display: flex; flex-wrap: wrap; gap: 10px; margin-top: 22px; }
 .footer-social a{
   width: 40px; height: 40px; border-radius: 50%; border: 1px solid rgba(255,255,255,.2);
   display: flex; align-items: center; justify-content: center; transition: background-color .2s ease, border-color .2s ease;
