@@ -302,7 +302,7 @@ section{ position: relative; }
   background: linear-gradient(160deg, var(--peach), var(--orange));
   display: flex; align-items: center; justify-content: center;
 }
-.story-photo svg{ width: 46%; opacity: .9; }
+.story-photo svg, .story-photo img{ width: 46%; opacity: .9; }
 
 .timeline{ display: grid; gap: 0; }
 .timeline-item{ display: grid; grid-template-columns: 90px 1fr; gap: 24px; padding: 26px 0; border-top: 1px solid var(--line); }
